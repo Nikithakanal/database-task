@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+</head>
+<body>
+    <div class="details">
+	<table border="2" id="draggable">
+		<tr>
+			<td>Name</td>
+			<td><span id="name"></span></td>
+        </tr>
+			
+		<tr>
+		<td>ID</td>
+		<td><span id="id"></span></td>
+		</tr>
+		<tr>
+		<td>Username</td>
+		<td><span id="username"></span></td>
+		</tr>
+		<tr>
+		<td>Address</td>
+		<td><span id="address"></span></td>
+		</tr>
+		<tr>
+		<td>Email</td>
+		<td><span id="email"></span></td>
+		</tr>
+	</table>
+	</div>
+
+      <script>
+        fetch("https://jsonplaceholder.typicode.com/users")
+        .then(res=>res.json())
+        .then(data=>{
+            console.log(data)
+            let {id,username,name,address,email}=data[0]
+            console.log(id)
+            console.log(username)
+            console.log(name)
+            console.log(address)
+             console.log(email)
+
+             document.querySelector("#id").innerText=id
+             document.querySelector("#username").innerText=username
+             document.querySelector("#name").innerText=name
+             document.querySelector("#email").innerText=email
+             document.querySelector("#address").innerText=address
+        })
+    </script>
+</body>
+</html>

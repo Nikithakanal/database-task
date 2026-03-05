@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label {
+            padding: 1%;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <form>
+            <div>
+                <label>First Name</label>
+                <input type="text" id="first" name="fname">
+            </div>
+            <div>
+                <label>Last Name</label>
+                <input type="text" id="last" name="lname">
+            </div>
+            <div>
+                <label>Email</label>
+                <input type="email" id="email" name="mail">
+            </div>
+            <div>
+                <label>Password</label>
+                <input type="password" id="pass">
+            </div>
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+    <script>
+        //First Name
+        document.getElementById("first").addEventListener("change", function (e) {
+            let fname = document.getElementById("first").value.trim()
+
+            const pattern = /^[a-zA-Z][a-zA-Z0-9_]{2,15}$/;   
+
+            if (fname == "") {
+                alert("Enter The Name")
+            }
+            else if(fname.length<=3 || fname.length>=20){
+                alert("3 Minimum Letter is allowed")
+            }
+            else if(!(pattern.test(fname))){
+               alert("Only Alphabet Character is allowed ")
+            }
+            else{
+                alert("successfully")
+            }
+        })
+       
+        //last name
+        document.getElementById("last").addEventListener("change",function(e){
+            let lname=document.getElementById("last").value.trim()
+
+              const  lastpattern = /^[a-zA-Z][a-zA-Z0-9_]{2,15}$/;  
+
+            if(lname=="")
+        {
+            alert("Enter the Last Name")
+        }
+        else if(lname.length<=3 || lname.length>=20){
+            alert("Minimum Enter the 3 character")
+        }
+      
+        else if(!(lastpattern.test(lname))){
+            alert("Only Alphabet Character Is Allowed")
+        }
+        else{
+            alert("successfully entered")
+        }
+
+        })
+      
+        //email
+         document.getElementById("email").addEventListener("change",function(e){
+         let error_msg="";
+            let mail=document.getElementById("email").value.trim();
+          const email_pattern = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
+           
+          if(mail==""){
+            error_msg="enter the email"
+          }
+          else if(!(email_pattern.text(email))){
+            error_msg="enter correct email"
+          }
+          
+         })
+
+    </script>
+</body>
+
+</html>

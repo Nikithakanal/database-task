@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    /* let promise=new Promise(function(resolve,reject){
+        let success=false;
+
+        if(success){
+            resolve("data received")
+        }
+        else{
+            reject("error whilw receiving data")
+        }
+     })
+
+     promise.then(function(result){
+        console.log(result)
+     })
+     .catch (function(error){
+        console.log(error)
+     })*/
+
+     let promise=new Promise(function(resolve,reject){
+        setTimeout(function(){
+            resolve("task completed in 3 sec")
+        },3000)
+     })
+     promise.then(function(result){
+        console.log(result)
+     })
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .position{
+        position: fixed;
+        top: 20px;
+        height: 100px;
+        right: 10px;
+        width: 100px;
+        background-color: blueviolet;
+       
+    }
+    .heading3{
+        position: sticky;
+        top: 20px;
+        height: 100px;
+        right: 10px;
+        width: 100px;
+        background-color: blueviolet;
+    }
+    .heading4{
+        position: relative;
+        top: 30px;
+        left: 40px;
+        width: 100px;
+         background-color: blueviolet;
+    }
+    .parent{
+        height:600px ;
+        width:600px ;
+        background-color: red;
+    }
+    .abso{
+      height: 200px;
+      width: 200px;
+      position: absolute;
+      background-color: aqua;
+      left: 30px;
+      top: 40px;
+    }
+    .gra_pa{
+     width: 800px;
+     height: 800px;
+     background-color: rgb(252, 8, 150);
+    }
+</style>
+<body>
+    <div>
+        <h1>Heading 1</h1>
+        <img src="./image1.jpg">
+    </div>
+    <div class="heading3">
+        <h1>Heading 3</h1>
+    </div>
+     <div class="heading4">
+        <h1>Heading 4</h1>
+    </div>
+    <div>
+        <h1>Heading 1</h1>
+        <img src="./image1.jpg">
+    </div>
+
+    <div class="gra_pa">
+        <h1>Parent element</h1>
+    <div class="parent">
+        <div class="abso">
+        <h1>Heading 16</h1>
+        </div>
+    </div>
+    </div>
+
+    <div class="position">
+    <h2>Heading 2</h2>
+    </div>
+</body>
+</html>

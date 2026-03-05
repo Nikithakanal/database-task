@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 20px;
+           
+        }
+
+        form {
+            border: 2px solid black;
+            padding: 20px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <form action="Student Registration" method="post">
+        <h1>Student Registration Form</h1>
+        <label>Name :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="text" placeholder="Enter the name"><br><br>
+        <label>Number :</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <input type="number" name="number" placeholder="Enter The Roll No"><br><br>
+        <label>Email ID :</label>&nbsp;&nbsp;&nbsp;
+        <input type="email" placeholder="Enter The Email"><br><br>
+        <label>Mobile No :</label>
+        <input type="number" name="Number" placeholder="Mobile No"><br><br>
+        <label>password :</label>&nbsp;&nbsp;
+        <input type="password" placeholder="Enter The Password"><br><br>
+        <label>Gender</label><br><br>
+        <label>Male</label>
+        <input type="radio" name="Gender" value="Male"><br><br>
+        <label>Female</label>
+        <input type="radio" name="Gender" value="Female"><br><br>
+        <label>Others</label>
+        <input type="radio" name="Gender" value="Others"><br><br>
+        <label>Department</label>
+        <select name="Department">
+            <option value="CSE">CSE</option>
+            <option value="EEE">EEE</option>
+            <option value="ECE">ECE</option>
+            <option value="BME">BME</option>
+            <option value="Mech">Mech</option>
+        </select><br><br>
+        <label>Hobbies</label><br><br>
+        <input type="checkbox" name="Hobbies" value="Reading">
+        <label>Reading</label>
+        <input type="checkbox" name="Hobbies" value="sports">
+        <label>Sports</label>
+        <input type="checkbox" name="Hobbies" value="Dancing">
+        <label>Dancing</label><br><br>
+        <label>Enter The Colour</label>
+        <input type="color" placeholder="Enter The Fav Colour"><br><br>
+        <label>Date Time</label>
+        <input type="datetime-local"><br><br>
+        <label>Select the file</label>
+        <input type="file" name="img_file"><br><br>
+        <label>Week</label>
+        <input type="week" name="week "><br><br>
+        <input style="background-color: red; border-radius: 3px;" type="submit" />
+        <input style="background-color: rgb(0, 17, 255); border-radius: 3px;" type="reset">
+    </form><br><br><br><br><br><br>
+    
+</body>
+
+</html>

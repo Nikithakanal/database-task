@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //mouse events
+
+        //click
+        function Say(){
+            alert("Hello Niki")
+        }
+       //double click
+       function said(){
+        alert("Hi Jack")
+       }
+
+       //mouse over
+
+       function changeText(x){
+         x.innerHTML="Mouse is Over"
+       }
+
+       //keyboard events
+       //keypress
+       function keypress(){
+        console.log("key pressed")
+       }
+     
+       //keyup
+       function keyup(){
+        console.log("key is Up")
+       }
+
+       //form Event
+       //onsubmit
+       function check(){
+        alert("form submitted")
+        return false;
+       }
+
+       //onchange
+       function changeColor(x){
+          alert("You Select"+x.value)
+       }
+
+       //windows event
+
+       //load
+         function pageload(){
+            alert("page loaded")
+         }  
+
+         //focus events
+          function msgfocus(){
+            console.log("msg Focused")
+          }
+
+          //blur
+          function blurMsg() {
+  console.log("Input lost focus");
+}
+
+//addEventListener
+ 
+    </script>
+</head>
+<body onload="pageload()">
+    <button onclick="Say()">Click Me</button>
+    <button ondblclick="said()">Click Me</button>
+    <p onmouseover="changeText(this)">Hover Me</p>
+    <input type="text" onkeydown="keypress()">
+    <input type="text" onkeyup="keyup()">
+    <br><br>
+    <div>
+    <form onsubmit="return check()">
+    <input type="text " id="name">
+    <button type="submit" >Submit</button>
+    </form>
+   </div>
+ <div>
+    <select onchange="changeColor(this)">
+        <option>Red</option>
+        <option>Blue</option>
+    </select>
+
+<input type="text" onfocus="msgfocus()">
+
+<input type="text" onblur="blurMsg()">
+
+<button id="btn">Click</button>
+
+
+
+<script>
+  document.getElementById("btn").addEventListener("click", function () {
+  alert("Button clicked!");
+});
+</script>
+</body>
+</html>

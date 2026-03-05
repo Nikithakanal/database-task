@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script>
+       const obj={
+        roll:45,
+        student_name:"rajan",
+        student_lastname:"kumar",
+        fullName: function() {
+    return this.student_name + " " + this.student_lastname;
+  }
+
+}
+let var1=obj.roll;
+
+for( let i in obj){
+    console.log(i+ " " +obj[i]);
+}
+ 
+let array1=[45,"kumar",true,null]
+ for(let i of array1 ){
+    console.log(i);
+ }
+ let string1="javaSCRIPT"
+
+ for(let i of string1)
+ {
+    console.log(i);
+    
+ }
+</script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let org=["alpha","beta"]
+        let dub=org
+        
+        console.log(org)
+        console.log(dub)
+
+        dub=[...org]
+        dub.push("78")
+        console.log(dub)
+
+         let dub1=[...dub]
+         dub1.push("96")
+            console.log(dub1)
+
+            org.push("hello")
+            console.log(org)
+            console.log(dub1)
+
+            let obj1={roll:45}
+            let obj2={...obj1}
+            console.log(obj2)
+
+            obj2={roll:28}
+
+            //array merging
+            let array2=["raj","rame,"]
+            let array3=[...array2,...org]
+            console.log(array3)
+
+            //obeject merging
+            let obj3={age:65}
+            let obj4={...obj3,...obj1,...obj2}
+            console.log(obj4)
+         
+
+
+            var min=Math.max(10,9,8,7,5)
+            console.log(min)
+            let a=[10,9,8,7,5];
+            let minmum=Math.min(...a)
+            console.log(minmum)
+
+
+
+            function added(...a){
+                console.log(a)
+                 var b=0;
+                for(let i of a){
+                    b+=i
+                }
+                return console.log(b);
+                    //   return console.log(a+b)
+            }
+            added(1,2,3)
+            added(2,4,67,9,3)
+
+            //spread in destruring
+            let d_arr=[45,56,78,92,7]
+            let [d,b]=d_arr;
+            console.log(d)
+            console.log(b)
+            console.log(c)
+
+           
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
